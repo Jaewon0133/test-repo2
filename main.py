@@ -10,3 +10,6 @@ print("Sum:", result)
 
 sub_result = num1 - num2
 print("Difference:", sub_result)
+
+mul_result = num1 * num2
+print("Product:", mul_result)
