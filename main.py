@@ -7,3 +7,6 @@ num2 = int(second)
 result = num1 + num2
 
 print("Sum:", result) 
+
+sub_result = num1 - num2
+print("Difference:", sub_result)
